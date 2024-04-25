@@ -22,7 +22,7 @@ Una vez conformados los grupos y definido la organización y repositorio en gith
 
 5- Crear un proyecto estilo kanban en Github. 
 
-6- Definir la estructura de páginas en la Wiki del repositorio en github a fin de poder documentar: Nombre y apellido de los integrantes del equipo como así también los roles de cada quién, registro de ceremonias de scrum: planning, review y retrospective (para esta última es importante publicar además el plan de mejora a ejecutar en la siguiente iteración), documento (https://docs.google.com/document/d/1iEXh7x6SQDkE3eHRmyorb-XhyrTbhQ1DIRcx3zFQnuM/edit?usp=sharing) del proyecto.
+6- Definir la estructura de páginas en la Wiki del repositorio en github a fin de poder documentar: Nombre y apellido de los integrantes del equipo como así también los roles de cada quién, registro de ceremonias de scrum: planning, review y retrospective (para esta última es importante publicar además el plan de mejora a ejecutar en la siguiente iteración), documento del proyecto. 
 
 **Asistentes:**
 
