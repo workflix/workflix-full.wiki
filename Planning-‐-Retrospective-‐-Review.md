@@ -1,14 +1,14 @@
 
 Planning - Retrospective - Review
 
-## 11/04 - Planning - Sprint 0
+## 17/04 - Planning - Sprint 0
 
-**Fecha: 11/04 al 26/04**
+**Fecha: 17/04 al 28/04**
 
 **_Objetivo del Sprint 0_**
 
 Sprint 0
-Fecha de cierre: 26/04/2024
+Fecha de cierre: 28/04/2024
 
 Una vez conformados los grupos y definido la organización y repositorio en github, deberán:
 
@@ -81,7 +81,7 @@ _Revisión de los resultados en comparación con el objetivo del Sprint_
 
 **Se discutió si se alcanzaron los objetivos establecidos al inicio del Sprint 0**
 
-### 26/04 - Retrospective - Sprint 0
+### 28/04 - Retrospective - Sprint 0
 
 **Agenda:**
 
