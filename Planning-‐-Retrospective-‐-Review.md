@@ -18,11 +18,11 @@ Una vez conformados los grupos y definido la organización y repositorio en gith
 
 3- Plantear Historias de Usuarios en base a los requerimientos del proyecto teniendo en cuenta una redacción y nomenclatura adecuada, ej “#US01 Como usuario quiero registrarme en el sitio web para comprar uno o varios productos” y su respectivos criterios de aceptación. Pueden utilizar la siguiente plantilla: [Plantilla Historias de Usuario] https://docs.google.com/document/d/1Pvq4_7oNmmNjZ0E0wvCrcIfhURcp9fJ7/edit
 
-4- Definir la documentación del proyecto mediante el documento[ IEEE830]https://docs.google.com/document/d/1Pvq4_7oNmmNjZ0E0wvCrcIfhURcp9fJ7/edit
+4- Definir la documentación del proyecto mediante el documento https://docs.google.com/document/d/1Pvq4_7oNmmNjZ0E0wvCrcIfhURcp9fJ7/edit
 
 5- Crear un proyecto estilo kanban en Github. 
 
-6- Definir la estructura de páginas en la Wiki del repositorio en github a fin de poder documentar: Nombre y apellido de los integrantes del equipo como así también los roles de cada quién, registro de ceremonias de scrum: planning, review y retrospective (para esta última es importante publicar además el plan de mejora a ejecutar en la siguiente iteración), documento [IEEE830](https://docs.google.com/document/d/1iEXh7x6SQDkE3eHRmyorb-XhyrTbhQ1DIRcx3zFQnuM/edit?usp=sharing) del proyecto.
+6- Definir la estructura de páginas en la Wiki del repositorio en github a fin de poder documentar: Nombre y apellido de los integrantes del equipo como así también los roles de cada quién, registro de ceremonias de scrum: planning, review y retrospective (para esta última es importante publicar además el plan de mejora a ejecutar en la siguiente iteración), documento (https://docs.google.com/document/d/1iEXh7x6SQDkE3eHRmyorb-XhyrTbhQ1DIRcx3zFQnuM/edit?usp=sharing) del proyecto.
 
 **Asistentes:**
 
