@@ -80,13 +80,14 @@ ___
 * _Identificación de áreas de mejora._
 * _Planificación de acciones para el próximo Sprint._
 
-**Desarrollo de la Retrospectiva del Sprint:**
+#### </div><br /></b>**Desarrollo de la Retrospectiva del Sprint:**
 
 _Identificación de puntos fuertes:_
 
 El equipo identificó las prácticas y procesos que funcionaron bien durante el Sprint 0 identificación de áreas de mejora:
 
 Se discutieron las áreas en las que el equipo podría mejorar su rendimiento y eficiencia.
+
 **¿Qué queremos mejorar?**
 
 El compromiso de algunos integrantes del grupo aún es un tema a mejorar ya que es muy difícil trabajar si no todos se dedican al 100% en el proyecto.
@@ -103,7 +104,10 @@ Fuimos ajustando la cantidad de meetings de acuerdo a las necesidades del moment
 Asignarnos las tareas que sabemos que vamos a poder concluir, para que así no haya contratiempos ni retrasos y se pueda continuar avanzando en el proyecto de manera prolija.
 Seguiremos reforzando la comunicación. 
 
-**Planificación de acciones para el próximo Sprint:**
+
+
+
+#### </div><br /></b>**Planificación de acciones para el próximo Sprint:**
 
 _**Se identificaron la mejoras a llevar adelante en los dos productos:**_ 
 * Implementaremos una estética coincidente en ambas aplicaciones.
@@ -115,7 +119,7 @@ _**Se identificaron la mejoras a llevar adelante en los dos productos:**_
 * Activaremos la búsqueda por rubro profesional en ambas aplicaciones.
 * En la aplicación móvil, se podrá contactar por WhatsApp a los profesionales.
 * Realizaremos pruebas de testing, sobre todo en el sitio web, en donde no se llevaron adelante con anterioridad.
-
+</div>
 
 
 
