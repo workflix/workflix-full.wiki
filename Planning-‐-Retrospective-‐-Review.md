@@ -114,6 +114,7 @@ _**Se identificaron la mejoras a llevar adelante en los dos productos:**_
 * Pondremos en funcionamiento la sección para restablecer la contraseña.
 * Activaremos la búsqueda por rubro profesional en ambas aplicaciones.
 * En la aplicación móvil, se podrá contactar por WhatsApp a los profesionales.
+* Realizaremos pruebas de testing, sobre todo en el sitio web, en donde no se llevaron adelante con anterioridad.
 
 
 
