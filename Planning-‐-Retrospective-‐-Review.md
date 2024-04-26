@@ -1,5 +1,5 @@
 
-Planning - Retrospective - Review
+
 
 ## 17/04 - Planning - Sprint 0
 
@@ -7,10 +7,7 @@ Planning - Retrospective - Review
 
 **_Objetivo del Sprint 0_**
 
-Sprint 0
-Fecha de cierre: 28/04/2024
 
-Una vez conformados los grupos y definido la organización y repositorio en github, deberán:
 
 1- Definir los roles de los miembros del equipo Scrum (Scrum master y Developer team). Documentar en la Wiki del Proyecto.
 
@@ -26,14 +23,14 @@ Una vez conformados los grupos y definido la organización y repositorio en gith
 
 **Asistentes:**
 
-* Scrum Master - Álvarez Natalia Beatriz
-* Product Owner- Prof. Viviana 
+* Scrum Master - Alvarez Natalia Beatriz
+* Product Owner- Prof. Viviana Guillen
 
 _Developers:_ 
 
 * Diaz, Yandira 
 * Giménez, Diego
-* Álvarez,Natalia
+* Alvarez,Natalia
 * Troncoso, Braian
 * López, Erick
 * Lorenti, Valentino
@@ -49,38 +46,32 @@ _Developers:_
 
 **Revisión del backlog del producto:**
 
-_Se revisó el backlog del producto actual y seleccionó elementos del backlog para el Sprint 0, el equipo discutió y seleccionó historias de usuario para el Sprint 0, en conjunto con estimación de esfuerzo y definición de criterios de aceptación_
+_Se revisó el backlog del producto actual y se seleccionaron elementos del backlog para el Sprint 0, el equipo discutió y seleccionó historias de usuario para el Sprint 0, en conjunto con estimación de esfuerzo y definición de criterios de aceptación_
 
 _El equipo estimó el esfuerzo necesario para completar las historias de usuario seleccionadas. Se definieron los criterios de aceptación para cada historia de usuario._
 
 **Compromiso del equipo:**
 
-1. El equipo se comprometió a completar las historias de usuario seleccionadas durante el Sprint 0
-2. La fecha de finalización del Sprint se estableció en 26/04/2024
-3. Revisión del Sprint 0
+1. El equipo se comprometió a completar las tareas seleccionadas para el Sprint 0
+2. La fecha de finalización del Sprint se estableció en 28/04/2024
 
+_____
 ### 24/04 - Review - Sprint 0
 
 **Agenda:**
 
-_Comentarios sobre los requerimientos completados._
+* _Comentarios sobre los requerimientos completados._
 
-_Obtención de comentarios de developers._
+* _Obtención de comentarios de developers._
 
-_Revisión de los resultados en comparación con el objetivo del Sprint._
+* _Revisión de los resultados en comparación con el objetivo del Sprint._
 
-**_Desarrollo de la Revisión del Sprint_**
+**Desarrollo de la Revisión del Sprint:**
+* _El equipo mostró los requerimientos desarrollados durante el Sprint 0:_ Se completó la wiki, el documento IEEE830, se realizó  el mapa de el sitio, se comenzó con la maquetación de algunas páginas, se pusieron en funcionamiento ambas aplicaciones y se estableció cuales iban a ser las mejoras.
 
-**Comentarios sobre los requerimientos completados**
+* _Se revisaron los resultados en comparación con el objetivo del Sprint:_ Se alcanzaron los objetivos del Sprint
 
-_El equipo mostró las requerimientos desarrollados durante el Sprint 0 _
-
-_El equipo presente proporcionó comentarios sobre las requerimientos desarrollados._
-
-_Revisión de los resultados en comparación con el objetivo del Sprint_
-
-**Se discutió si se alcanzaron los objetivos establecidos al inicio del Sprint 0**
-
+___
 ### 28/04 - Retrospective - Sprint 0
 
 **Agenda:**
@@ -105,17 +96,27 @@ El compromiso en avisar si no se llega a cumplir con los tiempos de alguna tarea
 
 Pudimos ayudarnos y colaborar para finalizar algunas tareas que quedaban pendientes.
 La comunicación entre compañeros ha empezado a mejorar, con escucha mas activa.
-La cantidad adecuada de meetings por fin de semana nos ayuda a poder estar al día con las novedades de todo el equipo.
+Fuimos ajustando la cantidad de meetings de acuerdo a las necesidades del momento, eso nos ayudó a poder estar al día con las novedades de todo el equipo.
 
 **¿Qué debemos empezar a hacer?**
 
-Asignar las tareas de mayor envergadura a los miembros más comprometidos del equipo para que así no haya contratiempos y se pueda continuar avanzando en el proyecto de manera prolija.
-Seguir reforzando la comunicación. 
+Asignarnos las tareas que sabemos que vamos a poder concluir, para que así no haya contratiempos ni retrasos y se pueda continuar avanzando en el proyecto de manera prolija.
+Seguiremos reforzando la comunicación. 
 
 **Planificación de acciones para el próximo Sprint:**
 
-_Se acordaron acciones concretas que el equipo implementará en el próximo Sprint para abordar las áreas de mejora identificadas._
-_Este documento proporciona una estructura para registrar y documentar los eventos clave de un Sprint en Scrum: la Planificación, la Revisión y la Retrospectiva. Cada sección incluye una agenda y detalles sobre lo que se discutió y acordó en cada evento. Esto facilita la comunicación y la colaboración dentro del equipo Scrum y brinda una referencia para futuros Sprints._
+_**Se identificaron la mejoras a llevar adelante en los dos productos:**_ 
+* Implementaremos una estética coincidente en ambas aplicaciones.
+* Agregaremos una página institucional, con información de Workflix, que direccione a la web o a descargar la app.
+* Haremos coincidir la misma base de datos de profesionales tanto en la web como en la aplicación móvil.
+* Incluiremos, en la aplicación móvil, un botón que direccione a la página web.
+* Agregaremos una activity para poder visualizar los profesionales mejor valorados.
+* Pondremos en funcionamiento la sección para restablecer la contraseña.
+* Activaremos la búsqueda por rubro profesional en ambas aplicaciones.
+* En la aplicación móvil, se podrá contactar por WhatsApp a los profesionales.
+
+
+
 
 
 ***
