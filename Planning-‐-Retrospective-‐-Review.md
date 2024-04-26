@@ -7,7 +7,7 @@
 
 **_Objetivo del Sprint 0_**
 
-
+[Respuesta a preguntas iniciales](https://github.com/workflix/workflix-full/discussions/3#discussioncomment-9241146)
 
 1- Definir los roles de los miembros del equipo Scrum (Scrum master y Developer team). Documentar en la Wiki del Proyecto.
 
