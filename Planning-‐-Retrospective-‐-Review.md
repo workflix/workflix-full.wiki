@@ -152,7 +152,7 @@ DER, Modelo Relacional, Script de la base de datos todo actualizado,
 Modelo de Caso de Uso y Diagrama de Clases .(1 mínimo. Ej. CRUD de Producto o Servicio).
 Creación de Apis Rest para: manipular los productos (alta, baja, modificación, lectura, listar), para el carrito de compras y finalmente para lograr la autenticación (login y registro de usuario).
 
-**Asistentes:**
+#### </div><br /></b>**Asistentes:**
 
 * Scrum Master - Alvarez Natalia Beatriz
 
@@ -186,6 +186,7 @@ _El equipo estimó el esfuerzo necesario para completar las tareas seleccionadas
 2. La fecha de finalización del Sprint se estableció en 13/05/2024.
 
 **Desarrollo de la Planificación del Sprint:**
+
 Se hará un nuevo diseño en la ingeniería de la página web, debido a que queremos utilizar la misma base de datos para ambos proyectos. Para esto debemos migrar, a un proyecto nuevo, todos los componentes del proyecto anterior, evaluar cuales sirven, descartar los que no sirven y rearmar toda la página para que cumpla con los requerimientos solicitados.
 
 _____
