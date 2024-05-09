@@ -1,3 +1,4 @@
 **Casos de uso - Sitio Web**
 
-![image](https://github.com/workflix/workflix-full/assets/106571110/3b999861-711b-4265-9f6d-4b6db91f5b12)
+
+![image](https://github.com/workflix/workflix-full/assets/106571110/6a47cec5-4af6-4ace-ae73-6a3b8e13bc26)
