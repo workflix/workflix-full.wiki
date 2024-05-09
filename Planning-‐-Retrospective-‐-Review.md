@@ -1,4 +1,4 @@
-
+# Sprint 0
 
 
 ## 17/04 - Planning - Sprint 0
@@ -125,4 +125,73 @@ _**Se identificaron la mejoras a llevar adelante en los dos productos:**_
 
 
 ***
+
+# Sprint 1
+
+## 29/04 - Planning - Sprint 1
+
+**Fecha: 29/04 al 15/05**
+
+**_Objetivo del Sprint 0_**
+
+La aplicación web debe tener los siguiente:
+
+**FrontEnd**
+
+Producción de una aplicación web SPA a partir de la maqueta definida en el Módulo FullStack. Debe incluir como mínimo los componentes de: landing page, dashboard, galería de productos con posibilidad de acceder a la descripción de los productos y su correspondiente compra, quienes somos y contacto.
+Sistema de rutas para permitir la navegación
+Formularios login y registro con sus respectivas validaciones y mensajes personalizados al usuario. Ej. validar por tipos de inputs (text, number, email, date, select, según lo que se requiera), agregar maxlenght y minlenght en los campos nombres, apellido, si solicitan DNI, usar MIN=1000000 MAX=99999999, por ejemplo. 
+Implementación del enlace de datos (data binding) entre los componentes (*.component.ts) y los templates (*.component.html).
+Implementación de servicios que provean de datos a los respectivos componentes.
+Formularios reactivos. Tablero de control (Gestión) o Dashboard con la implementación del carrito. Conexión con backend para recuperar los datos de los productos/servicios y detalles de producto/servicios. Conexión con el backend para el registro e inicio de sesión. Agregar rutas protegidas a la navegación en base al usuario autenticado/autorizado. 
+Definición de la Api Rest y los endpoints necesarios para las funcionalidades. 
+
+**Backend**
+
+DER, Modelo Relacional, Script de la base de datos todo actualizado, 
+Modelo de Caso de Uso y Diagrama de Clases .(1 mínimo. Ej. CRUD de Producto o Servicio).
+Creación de Apis Rest para: manipular los productos (alta, baja, modificación, lectura, listar), para el carrito de compras y finalmente para lograr la autenticación (login y registro de usuario).
+
+**Asistentes:**
+
+* Scrum Master - Alvarez Natalia Beatriz
+
+_Developers:_ 
+
+* Diaz, Yandira 
+* Giménez, Diego
+* Alvarez,Natalia
+* Troncoso, Braian
+* López, Erick
+* Lorenti, Valentino
+* Gómez, Mariela Beatriz
+
+**Agenda:**
+
+* Revisión del backlog del producto.
+* Selección de elementos del backlog para el Sprint 1
+* Estimación de esfuerzo y definición de criterios de aceptación.
+* Compromiso del equipo.
+* Desarrollo de la Planificación del Sprint:
+
+**Revisión del backlog del producto:**
+
+_Se revisó el backlog del producto actual, se agregaron nuevas tareas y se seleccionaron elementos del backlog para el Sprint 1, el equipo discutió y seleccionó historias de usuario y tareas para el Sprint 1, en conjunto con estimación de esfuerzo y definición de criterios de aceptación_
+
+_El equipo estimó el esfuerzo necesario para completar las tareas seleccionadas. Se definieron los criterios de aceptación para cada historia de usuario. La historia de usuario estará completa cuando cumpla todos las tareas que la componen (Frontend y Backend), a su vez cada tarea puede contener sub-tareas_
+
+**Compromiso del equipo:**
+
+1. El equipo se comprometió a completar las tareas seleccionadas para el Sprint 1.
+2. La fecha de finalización del Sprint se estableció en 13/05/2024.
+
+**Desarrollo de la Planificación del Sprint:**
+Se hará un nuevo diseño en la ingeniería de la página web, debido a que queremos utilizar la misma base de datos para ambos proyectos. Para esto debemos migrar, a un proyecto nuevo, todos los componentes del proyecto anterior, evaluar cuales sirven, descartar los que no sirven y rearmar toda la página para que cumpla con los requerimientos solicitados.
+
+_____
+### 13/05 - Review - Sprint 1
+
+___
+### 13/05 - Retrospective - Sprint 1
+
 
