@@ -191,8 +191,12 @@ Se hará un nuevo diseño en la ingeniería de la página web, debido a que quer
 
 _____
 ### 13/05 - Review - Sprint 1
-
+[Enlace a review en tablero](https://ideaboardz.com/for/Review%2017%2F05/5284920)
 ___
 ### 13/05 - Retrospective - Sprint 1
+
+[Enlace a Retrospective en tablero](https://ideaboardz.com/for/Retrospective%2017%2F05%2F2024%20-%20Workflix/5284922?
+
+___
 
 
