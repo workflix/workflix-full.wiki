@@ -221,6 +221,62 @@ Para este Sprint se requiere lo siguiente:
 * Logra gestionar una persistencia de datos
 
 
+**Asistentes:**
+
+* Scrum Master - Alvarez Natalia Beatriz
+
+_Developers:_ 
+
+* Diaz, Yandira 
+* Giménez, Diego
+* Alvarez,Natalia
+* Troncoso, Braian
+* López, Erick
+* Lorenti, Valentino
+* Gómez, Mariela Beatriz
+
+**Agenda:**
+
+* Revisión del backlog del producto.
+* Selección de elementos del backlog para el Sprint 1
+* Estimación de esfuerzo y definición de criterios de aceptación.
+* Compromiso del equipo.
+* Desarrollo de la Planificación del Sprint:
+
+**Revisión del backlog del producto:**
+
+Se revisó el Product Backlog para este sprint, las tareas son las que estaban planteadas en el Sprint 0 para la app móvil de acuerdo a las US. Además se sumaron otras sobre mejoras para la web y la app móvil.
+
+**Selección de elementos del backlog para el Sprint 1**
+
+Todas las tareas en el Product Backlog hay que realizarlas en este Sprint, priorizando las más importantes de acuerdo a los requerimientos.
+
+**Estimación de esfuerzo y definición de criterios de aceptación**
+
+El criterio de aceptación de una tarea depende de la tarea misma. 
+* Si es un html o una activity: debe ser responsive - debe contar con todos los campos requeridos en la página - La estética debe ser acorde al conjunto.
+* Si es de funcionalidad: debo comprobar que el código realmente funciones y realice lo que dice la tarea antes de hacer Pull Request.
+
+En ambos casos se debe comprobar que lo hecho no afecte al resto del proyecto y que todo siga funcionando como lo venía haciendo. Si no está terminado no se acepta la Pull Request. Se sigue trabajando en ramas por tareas, no se sube nada directo a develop sin pasar por Pull Request.
+
+
+**Compromiso del equipo.**
+
+Cada uno se compromete a tomar tareas que puede realizar.
+La fecha de finalización del Sprint se estableció en 03/06/2024
+
+**Desarrollo de la Planificación del Sprint 2:**
+
+Comprobamos el funcionamiento de la App Móvil. La misma trae los profesionales agregados a la base de datos pero no muestra las fotos. Funciona el Registro, pero no el Login. Encontramos alguanos bug y mejoras para realizar y se abriran las tareas correspondiente.
+Trabajaremos sobre las mejoras y bug que hemos detectado en la app móvil y en la página web. Nos asignaremos tareas de acuerdo a nuestras posibilidades. Tenemos que tener en cuenta los tiempos de cierre para poder testear todo con anticipación, con lo cual trataremos de tener todo listo para el 30/05.
+
+_____
+### 13/05 - Review - Sprint 2
+___
+### 13/05 - Retrospective - Sprint 2
+
+
+
 
 
 
