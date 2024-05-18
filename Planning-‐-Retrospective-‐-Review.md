@@ -271,9 +271,9 @@ Comprobamos el funcionamiento de la App Móvil. La misma trae los profesionales 
 Trabajaremos sobre las mejoras y bug que hemos detectado en la app móvil y en la página web. Nos asignaremos tareas de acuerdo a nuestras posibilidades. Tenemos que tener en cuenta los tiempos de cierre para poder testear todo con anticipación, con lo cual trataremos de tener todo listo para el 30/05.
 
 _____
-### 13/05 - Review - Sprint 2
+### 03/06 - Review - Sprint 2
 ___
-### 13/05 - Retrospective - Sprint 2
+### 03/06 - Retrospective - Sprint 2
 
 
 
