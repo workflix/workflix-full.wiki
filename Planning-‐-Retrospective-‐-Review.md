@@ -132,7 +132,7 @@ _**Se identificaron la mejoras a llevar adelante en los dos productos:**_
 
 **Fecha: 29/04 al 15/05**
 
-**_Objetivo del Sprint 0_**
+**_Objetivo del Sprint 1_**
 
 La aplicación web debe tener los siguiente:
 
@@ -195,8 +195,32 @@ _____
 ___
 ### 13/05 - Retrospective - Sprint 1
 
-[Enlace a Retrospective en tablero](https://ideaboardz.com/for/Retrospective%2017%2F05%2F2024%20-%20Workflix/5284922?
+[Enlace a Retrospective en tablero](https://ideaboardz.com/for/Retrospective%2017%2F05%2F2024%20-%20Workflix/5284922)
 
-___
+***
+# Sprint 2
+
+## 18/05 - Planning - Sprint 2
+
+**Fecha: 15/05 al 03/06**
+
+**_Objetivo del Sprint 2_**
+
+Para este Sprint se requiere lo siguiente:
+
+* Generar un archivo Readme.md con el proyecto nuevo, en coherencia con lo presentado
+* Realizar al menos un caso de Testing para la aplicación Web y otro para la App Móvil.
+* Aplicar accesibilidad dentro del proyecto web/móvil
+* Definir en algún punto la seguridad tanto en la aplicación Web como en la App Móvil.
+* Que la aplicación funcione y compile correctamente.
+* Navegabilidad completa entre las activitys, funcionando los botones correctamente, regresando al punto principal	
+* Crear una página de contacto	
+* AplicaR estética coherente en estilos y colores, imágenes, etc.	
+* Crear un login funcional (que se conecte con algún método sugerido)	
+* CRUD básico funcional de productos o servicios y otro de usuarios	
+* Logra gestionar una persistencia de datos
+
+
+
 
 
