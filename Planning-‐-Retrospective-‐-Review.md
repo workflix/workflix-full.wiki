@@ -191,7 +191,8 @@ Se hará un nuevo diseño en la ingeniería de la página web, debido a que quer
 
 _____
 ### 13/05 - Review - Sprint 1
-[Enlace a review en tablero](https://ideaboardz.com/for/Review%2017%2F05/5284920)
+
+[Enlace a Review en tablero](https://ideaboardz.com/for/Review%2017%2F05/5284920)
 ___
 ### 13/05 - Retrospective - Sprint 1
 
@@ -272,8 +273,27 @@ Trabajaremos sobre las mejoras y bug que hemos detectado en la app móvil y en l
 
 _____
 ### 03/06 - Review - Sprint 2
+
+**Agenda:**
+
+* _Identificación de puntos fuertes._
+* _Identificación de áreas de mejora._
+* _Planificación de acciones para el próximo Sprint._
+
+#### </div><br /></b>**Desarrollo de la Retrospectiva del Sprint:**
+
+_Identificación de puntos fuertes:_
+
+El equipo identificó las prácticas y procesos que funcionaron bien durante el Sprint 2 identificación de áreas de mejora:
+
+Se discutieron las áreas en las que el equipo podría mejorar su rendimiento y eficiencia.
+
+
+[Enlace a Review en tablero](https://ideaboardz.com/for/Review%2003%2F06%2F2024%20-%20Workflix/5290933)
 ___
 ### 03/06 - Retrospective - Sprint 2
+
+[Enlace a Retrospective en tablero](https://ideaboardz.com/for/Retrospective%2003%2F06%2F2024%20-%20Workflix/5290934)
 
 
 
