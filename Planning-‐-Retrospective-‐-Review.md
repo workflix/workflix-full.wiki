@@ -276,6 +276,25 @@ _____
 
 **Agenda:**
 
+* _Comentarios sobre los requerimientos completados._
+
+* _Obtención de comentarios de developers._
+
+* _Revisión de los resultados en comparación con el objetivo del Sprint._
+
+**Desarrollo de la Revisión del Sprint:**
+
+* _El equipo mostró los requerimientos desarrollados durante el Sprint 2.
+
+* _Se revisaron los resultados en comparación con el objetivo del Sprint.
+
+
+[Enlace a Review en tablero](https://ideaboardz.com/for/Review%2003%2F06%2F2024%20-%20Workflix/5290933)
+___
+### 03/06 - Retrospective - Sprint 2
+
+**Agenda:**
+
 * _Identificación de puntos fuertes._
 * _Identificación de áreas de mejora._
 * _Planificación de acciones para el próximo Sprint._
@@ -287,11 +306,6 @@ _Identificación de puntos fuertes:_
 El equipo identificó las prácticas y procesos que funcionaron bien durante el Sprint 2 identificación de áreas de mejora:
 
 Se discutieron las áreas en las que el equipo podría mejorar su rendimiento y eficiencia.
-
-
-[Enlace a Review en tablero](https://ideaboardz.com/for/Review%2003%2F06%2F2024%20-%20Workflix/5290933)
-___
-### 03/06 - Retrospective - Sprint 2
 
 [Enlace a Retrospective en tablero](https://ideaboardz.com/for/Retrospective%2003%2F06%2F2024%20-%20Workflix/5290934)
 
