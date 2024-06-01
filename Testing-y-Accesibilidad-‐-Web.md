@@ -8,8 +8,6 @@
 | CP3 | Ingresar a https://www.workflix.com.ar/ingresar, solo con clave | 3 | Ingresar al sitio https://www.workflix.com.ar/ingresar, solo con clave presionar Ingresar | Conectarse al sitio web workflix/ingresar | Clave | Visualizar un mensaje de que el nombre de usuario o contraseña es incorrecto | Se visualiza el mensaje "Nombre de usuario o contraseña incorrectas" |
 | CP4 | Ingresar a https://www.workflix.com.ar/ingresar, con correo y clave no válidos | 4 | Ingresar al sitio https://www.workflix.com.ar/ingresar, con correo y clave aleatorio, presionar Ingresar | Conectarse al sitio web workflix/ingresar | Correo electrónico y clave aleatoria | Que muestre un mensaje de nombre de usuario o contraseña incorrecta | Se observa el mensaje "Nombre de usuario o contraseña incorrectas"|
 | CP5 | Ingresar a https://www.workflix.com.ar/ingresar, con correo y clave válidos | 5 | Ingresar al sitio https://www.workflix.com.ar/ingresar, con correo y clave correctos, presionar Ingresar | Conectarse al sitio web workflix/ingresar, contar con correo y clave válidos | Correo electrónico y clave registrados en la plataforma | Mostrar mensaje de Bienvenida a Workflix | Muestra un mensaje de Bienvenida a Workflix |
-| CP6 | ... | 6 | ... | ... | ... | |
-| CP7 | ... | 7 | ... | ... | ... | |
 
 ## Detalle de evidencias:
 
