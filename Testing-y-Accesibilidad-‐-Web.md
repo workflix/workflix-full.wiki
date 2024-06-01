@@ -17,13 +17,21 @@ CP1:
  
 ![CP1](https://github.com/workflix/workflix-full/assets/99927474/54b8afee-7be3-4e6c-8b14-dd1ea899fc09)
 
-CP2
+CP2:
 
-CP3
+![CP2](https://github.com/workflix/workflix-full/assets/99927474/510a4aef-5c43-4b0f-b320-a6d4af30a5da)
 
-CP4
+CP3:
 
-CP5
+![CP3](https://github.com/workflix/workflix-full/assets/99927474/376171f4-0f3a-4720-a366-a75b4779be90)
+
+CP4:
+
+![CP4](https://github.com/workflix/workflix-full/assets/99927474/bf2f10d6-038f-4c6d-a905-c429b6e2d01d)
+
+CP5:
+
+![CP5](https://github.com/workflix/workflix-full/assets/99927474/694e471e-38e8-4c4e-91d5-a6fa7620f0b4)
 
 CP6
 
