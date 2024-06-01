@@ -13,7 +13,8 @@
 
 ## Detalle de evidencias:
 
-CP1: 
+CP1:
+ 
 ![CP1](https://github.com/workflix/workflix-full/assets/99927474/54b8afee-7be3-4e6c-8b14-dd1ea899fc09)
 
 CP2
