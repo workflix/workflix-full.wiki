@@ -14,8 +14,6 @@
 
 CP1:
 
-<img src="![CP1-mobile](https://github.com/workflix/workflix-full/assets/99927474/e1568ff1-af28-4ca1-abe8-179ec65e6727)" width="50"/>
-
 ![CP1-mobile](https://github.com/workflix/workflix-full/assets/99927474/e1568ff1-af28-4ca1-abe8-179ec65e6727)
 
 ![CP1 1-mobile](https://github.com/workflix/workflix-full/assets/99927474/537c03ba-41e3-4746-b1ba-26b489c3c001)
