@@ -11,7 +11,12 @@
 | CP7 | Ver Menú Desplegable | 7 | Ingresar a WorkflixApp y presionar menú desplegable | Tener instalada la aplicación WorkfixApp para Android | Presionar el botón de menú (tres líneas) que se encuentra en la esquina superior izquierda | Se debe desplegar un menú con opciones de navegabilidad |Se despliega un menú de opciones para navegar en la aplicación |
 
 ## Detalle de evidencia:
-CP1
+
+CP1:
+![CP1-mobile](https://github.com/workflix/workflix-full/assets/99927474/e1568ff1-af28-4ca1-abe8-179ec65e6727)
+![CP1 1-mobile](https://github.com/workflix/workflix-full/assets/99927474/537c03ba-41e3-4746-b1ba-26b489c3c001)
+![CP1 2-mobile](https://github.com/workflix/workflix-full/assets/99927474/e1ff30fe-e181-42e2-a276-d1df41fbfaf1)
+
 
 CP2
 
