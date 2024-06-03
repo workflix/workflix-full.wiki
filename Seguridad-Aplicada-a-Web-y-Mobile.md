@@ -22,7 +22,7 @@ También, en el backend, cuando recibimos la contraseña del usuario, esta se ha
 
 ![image](https://github.com/workflix/workflix-full/assets/106571110/c4b725fe-48a7-48e4-81e4-a2952bb9b264)
 
-**Base de Datos con columna tipo_usuario**
+**Columna tipo_usuario en Base de Datos**
 
 ![image](https://github.com/workflix/workflix-full/assets/106571110/8fc011d7-ba77-4af6-9779-abbe23769239)
 
