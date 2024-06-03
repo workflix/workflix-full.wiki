@@ -46,14 +46,29 @@ CP4:
 ***
 <image src="https://github.com/workflix/workflix-full/assets/99927474/35e3921a-7ef2-4b63-b509-70007c61be2b" width="20%">
 
+CP5:
+
+<image src="https://github.com/workflix/workflix-full/assets/99927474/4e11a9a3-48f7-4843-87c1-1548d71bc64f" width="20%">
+***
+<image src="https://github.com/workflix/workflix-full/assets/99927474/e1568ff1-af28-4ca1-abe8-179ec65e6727" width="20%">
+***
+<image src="https://github.com/workflix/workflix-full/assets/99927474/aabc42bc-b384-43b3-8d28-7b370a30b6f9" width="20%">
 
 
-CP5
+CP6:
 
-CP6
+<image src="https://github.com/workflix/workflix-full/assets/99927474/4e11a9a3-48f7-4843-87c1-1548d71bc64f" width="20%">
+***
+<image src="https://github.com/workflix/workflix-full/assets/99927474/e1568ff1-af28-4ca1-abe8-179ec65e6727" width="20%">
+***
+<image src="https://github.com/workflix/workflix-full/assets/99927474/8c740543-0b5c-40e1-a098-c075047e8679" width="20%">
+***
+<image src="https://github.com/workflix/workflix-full/assets/99927474/1caaa796-e24d-47f1-84cd-6db7548e6884" width="20%">
 
-CP7
-
+CP7:
+<image src="https://github.com/workflix/workflix-full/assets/99927474/4e11a9a3-48f7-4843-87c1-1548d71bc64f" width="20%">
+***
+<image src="https://github.com/workflix/workflix-full/assets/99927474/f55dc148-ed65-457a-a3c9-e3197c057ca9" width="20%">
 
 
 ## Video de Accesibilidad
