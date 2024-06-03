@@ -72,6 +72,7 @@ CP7:
 <image src="https://github.com/workflix/workflix-full/assets/99927474/f55dc148-ed65-457a-a3c9-e3197c057ca9" width="20%">
 
 
+
 ## Video de Accesibilidad
 
 [Link a video](https://youtube.com/shorts/BTqrAS-Wtgo)
