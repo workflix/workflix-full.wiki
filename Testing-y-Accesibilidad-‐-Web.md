@@ -32,3 +32,11 @@ CP5:
 ![CP5](https://github.com/workflix/workflix-full/assets/99927474/694e471e-38e8-4c4e-91d5-a6fa7620f0b4)
 
 
+## Video de Accesibilidad
+
+[Link a video](https://youtube.com/shorts/BTqrAS-Wtgo)
+
+
+
+https://github.com/workflix/workflix-full/assets/99927474/f6ea82f9-2649-4125-a569-924b7d238d94
+
