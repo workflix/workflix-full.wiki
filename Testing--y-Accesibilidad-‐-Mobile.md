@@ -66,6 +66,7 @@ CP6:
 <image src="https://github.com/workflix/workflix-full/assets/99927474/1caaa796-e24d-47f1-84cd-6db7548e6884" width="20%">
 
 CP7:
+
 <image src="https://github.com/workflix/workflix-full/assets/99927474/4e11a9a3-48f7-4843-87c1-1548d71bc64f" width="20%">
 ***
 <image src="https://github.com/workflix/workflix-full/assets/99927474/f55dc148-ed65-457a-a3c9-e3197c057ca9" width="20%">
