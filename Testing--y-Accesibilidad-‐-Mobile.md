@@ -16,10 +16,6 @@ CP1:
 
 <image src="https://github.com/workflix/workflix-full/assets/99927474/4e11a9a3-48f7-4843-87c1-1548d71bc64f" width="20%">
 ***
-<image src="https://github.com/workflix/workflix-full/assets/99927474/e1568ff1-af28-4ca1-abe8-179ec65e6727" width="20%">
-***
-<image src="https://github.com/workflix/workflix-full/assets/99927474/537c03ba-41e3-4746-b1ba-26b489c3c001" width="20%">
-***
 <image src="https://github.com/workflix/workflix-full/assets/99927474/e1ff30fe-e181-42e2-a276-d1df41fbfaf1" width="20%">
 
 CP2:
