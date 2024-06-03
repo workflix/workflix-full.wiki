@@ -14,6 +14,8 @@
 
 CP1:
 
+<image src="https://github.com/workflix/workflix-full/assets/99927474/4e11a9a3-48f7-4843-87c1-1548d71bc64f" width="20%">
+***
 <image src="https://github.com/workflix/workflix-full/assets/99927474/e1568ff1-af28-4ca1-abe8-179ec65e6727" width="20%">
 ***
 <image src="https://github.com/workflix/workflix-full/assets/99927474/537c03ba-41e3-4746-b1ba-26b489c3c001" width="20%">
@@ -22,11 +24,29 @@ CP1:
 
 CP2:
 
+<image src="https://github.com/workflix/workflix-full/assets/99927474/4e11a9a3-48f7-4843-87c1-1548d71bc64f" width="20%">
+***
+<image src="https://github.com/workflix/workflix-full/assets/99927474/e1568ff1-af28-4ca1-abe8-179ec65e6727" width="20%">
+***
+<image src="https://github.com/workflix/workflix-full/assets/99927474/77bb0954-14fb-4dbc-a14f-c0315027a068" width="20%">
+
+CP3:
+
+<image src="https://github.com/workflix/workflix-full/assets/99927474/4e11a9a3-48f7-4843-87c1-1548d71bc64f" width="20%">
+***
+<image src="https://github.com/workflix/workflix-full/assets/99927474/e1568ff1-af28-4ca1-abe8-179ec65e6727" width="20%">
+***
+<image src="https://github.com/workflix/workflix-full/assets/99927474/12abb469-f3bd-4cf7-acf3-e1023cd43b5e" width="20%">
+
+CP4:
+
+<image src="https://github.com/workflix/workflix-full/assets/99927474/4e11a9a3-48f7-4843-87c1-1548d71bc64f" width="20%">
+***
+<image src="https://github.com/workflix/workflix-full/assets/99927474/e1568ff1-af28-4ca1-abe8-179ec65e6727" width="20%">
+***
+<image src="https://github.com/workflix/workflix-full/assets/99927474/35e3921a-7ef2-4b63-b509-70007c61be2b" width="20%">
 
 
-CP3
-
-CP4
 
 CP5
 
