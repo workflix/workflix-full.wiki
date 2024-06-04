@@ -34,9 +34,8 @@ CP5:
 
 ## Video de Accesibilidad
 
-[Link a video](https://youtube.com/shorts/BTqrAS-Wtgo)
-
-
-
 https://github.com/workflix/workflix-full/assets/99927474/f6ea82f9-2649-4125-a569-924b7d238d94
+
+
+https://github.com/workflix/workflix-full/assets/99927474/d9ef5436-8307-4378-a095-390c1b90d61c
 
