@@ -1,1 +1,0 @@
-Perspectiva del producto
